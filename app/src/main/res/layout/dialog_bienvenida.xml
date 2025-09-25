@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/rounded_popup_bg"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <ImageView
+        android:id="@+id/ivBienvenidaIcon"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:src="@drawable/ic_star"
+        android:layout_marginBottom="12dp"
+        android:contentDescription="Bienvenida"/>
+
+    <TextView
+        android:id="@+id/tvBienvenidaTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Bienvenido!"
+        android:textSize="22sp"
+        android:textColor="#3949AB"
+        android:textStyle="bold"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvBienvenidaMensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido a Juegos Retro 3000.\nGracias por registrarte. Esperamos que disfrutes de nuestros juegos."
+        android:textSize="16sp"
+        android:textColor="#222"
+        android:fontFamily="sans-serif"
+        android:textAlignment="center"
+        android:gravity="center"/>
+</LinearLayout>

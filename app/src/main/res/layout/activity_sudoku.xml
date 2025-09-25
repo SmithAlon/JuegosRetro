@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#2C1810"
+    android:padding="16dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SUDOKU"
+        android:textSize="32sp"
+        android:textColor="#E8D5C4"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:fontFamily="serif" />
+
+    <!-- Selector de dificultad -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona la dificultad:"
+        android:textColor="#D4B896"
+        android:textSize="18sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="10dp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/btneasy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fácil"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#5D4037"
+            android:textColor="#E8D5C4" />
+
+        <Button
+            android:id="@+id/btnMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medio"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#6D4C41"
+            android:textColor="#E8D5C4" />
+
+        <Button
+            android:id="@+id/btnHard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Difícil"
+            android:backgroundTint="#795548"
+            android:textColor="#E8D5C4" />
+
+    </LinearLayout>
+
+    <!-- Tablero de Sudoku -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <GridLayout
+                android:id="@+id/sudokuBoard"
+                android:layout_width="320dp"
+                android:layout_height="320dp"
+                android:rowCount="9"
+                android:columnCount="9"
+                android:layout_gravity="center"
+                android:layout_margin="8dp"
+                android:background="#3E2723"
+                android:padding="4dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Panel de números -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona un número:"
+        android:textColor="#D4B896"
+        android:textSize="16sp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp" />
+
+    <!-- FILA 1 DE BOTONES DE NÚMERO -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal">
+
+        <Button
+            android:id="@+id/num1"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num2"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="2"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num3"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="3"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num4"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="4"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num5"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="5"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <!-- FILA 2 DE BOTONES DE NÚMERO -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/num6"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="6"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num7"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="7"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num8"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="8"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/num9"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="9"
+            android:layout_margin="2dp"
+            android:backgroundTint="#8D6E63"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/numClear"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="X"
+            android:layout_margin="2dp"
+            android:backgroundTint="#A1887F"
+            android:textColor="#E8D5C4"
+            android:textSize="20sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <!-- Botones de control -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_horizontal">
+
+        <Button
+            android:id="@+id/btnNewGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nuevo Juego"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="#6D4C41"
+            android:textColor="#E8D5C4" />
+
+        <Button
+            android:id="@+id/btnCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Verificar"
+            android:backgroundTint="#8BC34A"
+            android:textColor="#1B5E20" />
+        <Button
+            android:id="@+id/btnSalir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Salir"
+            android:backgroundTint="#B71C1C"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

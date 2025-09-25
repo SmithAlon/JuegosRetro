@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/blackjackRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#194E23">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blackjack"
+        android:textSize="44sp"
+        android:textColor="#FFD600"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:fontFamily="casual"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="32dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Mesa cuadrada con borde negro -->
+    <FrameLayout
+        android:id="@+id/tableSquare"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/table_square"
+        app:layout_constraintWidth_percent="0.85"
+        app:layout_constraintHeight_percent="0.47"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/status"
+        android:layout_marginBottom="16dp">
+
+        <!-- Dealer -->
+        <LinearLayout
+            android:id="@+id/dealerArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dealer"
+                android:textSize="22sp"
+                android:textColor="#FFD600"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="6dp"/>
+
+            <!-- Primera fila de cartas dealer -->
+            <LinearLayout
+                android:id="@+id/dealerCardsRow1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="4dp"/>
+            <!-- Segunda fila de cartas dealer -->
+            <LinearLayout
+                android:id="@+id/dealerCardsRow2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal"/>
+        </LinearLayout>
+
+        <!-- Jugador -->
+        <LinearLayout
+            android:id="@+id/playerArea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jugador"
+                android:textSize="22sp"
+                android:textColor="#FFD600"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginBottom="6dp"/>
+
+            <!-- Primera fila de cartas jugador -->
+            <LinearLayout
+                android:id="@+id/playerCardsRow1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal"
+                android:layout_marginBottom="4dp"/>
+            <!-- Segunda fila de cartas jugador -->
+            <LinearLayout
+                android:id="@+id/playerCardsRow2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_horizontal"/>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Estado del juego (fuera de la mesa) -->
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Presiona DEAL para empezar!"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:background="#212121"
+        android:padding="10dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"
+        android:elevation="3dp"
+        android:fontFamily="monospace"
+        app:layout_constraintTop_toBottomOf="@id/tableSquare"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Botones de acción -->
+    <LinearLayout
+        android:id="@+id/actionButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintTop_toBottomOf="@id/status"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/dealBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Deal"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600"
+            android:textColor="#194E23"
+            android:layout_marginEnd="8dp"
+            android:fontFamily="monospace"
+            android:elevation="2dp"/>
+
+        <Button
+            android:id="@+id/hitBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hit"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600"
+            android:textColor="#194E23"
+            android:layout_marginEnd="8dp"
+            android:fontFamily="monospace"
+            android:elevation="2dp"/>
+
+        <Button
+            android:id="@+id/standBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Stand"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FFD600"
+            android:textColor="#194E23"
+            android:fontFamily="monospace"
+            android:elevation="2dp"/>
+    </LinearLayout>
+
+    <!-- Botón de salir -->
+    <Button
+        android:id="@+id/btnSalir"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="🚪 Salir"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="#F24B3F"
+        android:textColor="#FFFFFF"
+        android:fontFamily="monospace"
+        android:elevation="3dp"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

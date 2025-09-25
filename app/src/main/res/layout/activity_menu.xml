@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#9FA8DA">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="45dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Black Jack -->
+        <LinearLayout
+            android:id="@+id/llBlackJack"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="#B39DDB"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_blackjack"
+                android:contentDescription="Icono Black Jack"
+                android:background="@drawable/square_bg"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Black Jack"
+                android:textSize="18sp"
+                android:textColor="#fff"
+                android:paddingTop="8dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Buscaminas -->
+        <LinearLayout
+            android:id="@+id/llBuscaminas"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="#B39DDB"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_buscaminas"
+                android:contentDescription="Icono Buscaminas"
+                android:background="@drawable/square_bg"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Buscaminas"
+                android:textSize="18sp"
+                android:textColor="#fff"
+                android:paddingTop="8dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Memorama -->
+        <LinearLayout
+            android:id="@+id/llMemorama"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="#B39DDB"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_memorama"
+                android:contentDescription="Icono Memorama"
+                android:background="@drawable/square_bg"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Memorama"
+                android:textSize="18sp"
+                android:textColor="#fff"
+                android:paddingTop="8dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Snake -->
+        <LinearLayout
+            android:id="@+id/llSnake"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="#B39DDB"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_snake"
+                android:contentDescription="Icono Snake"
+                android:background="@drawable/square_bg"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Snake"
+                android:textSize="18sp"
+                android:textColor="#fff"
+                android:paddingTop="8dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Sudoku -->
+        <LinearLayout
+            android:id="@+id/llSudoku"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="#B39DDB"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_sudoku"
+                android:contentDescription="Icono Sudoku"
+                android:background="@drawable/square_bg"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sudoku"
+                android:textSize="18sp"
+                android:textColor="#fff"
+                android:paddingTop="8dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Tenis -->
+        <LinearLayout
+            android:id="@+id/llTenis"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:background="#B39DDB"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ic_tenis"
+                android:contentDescription="Icono Tenis"
+                android:background="@drawable/square_bg"
+                android:scaleType="centerCrop"
+                android:clipToOutline="true"
+                android:padding="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tenis"
+                android:textSize="18sp"
+                android:textColor="#fff"
+                android:paddingTop="8dp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- Botón cerrar sesión -->
+        <Button
+            android:id="@+id/btnCerrarSesion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cerrar sesión"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:background="#3949AB"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="24dp"
+            android:paddingLeft="32dp"
+            android:paddingRight="32dp"
+            android:fontFamily="monospace"
+            android:elevation="4dp"
+            android:gravity="center"/>
+    </LinearLayout>
+</ScrollView>
